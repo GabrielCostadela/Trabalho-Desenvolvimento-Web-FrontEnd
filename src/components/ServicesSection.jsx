@@ -28,7 +28,6 @@ export default function ServicesSection() {
           ))}
         </div>
 
-        {/* CTA Section */}
         <div className="row mt-5 pt-5">
           <div className="col-lg-8 mx-auto text-center">
             <div

@@ -1,5 +1,3 @@
-/* App Customization */
-
 .navbar-brand {
   font-size: 1.5rem;
   font-weight: 700;
@@ -9,15 +7,12 @@
 .navbar-brand:hover {
   opacity: 0.8;
 }
-
-/* Hero Section Customization */
 .min-vh-100 {
   min-height: 100vh;
   display: flex;
   align-items: center;
 }
 
-/* Smooth Transitions */
 a {
   transition: color 0.3s ease;
 }
@@ -26,8 +21,6 @@ a:hover {
   color: #6366f1;
   text-decoration: none;
 }
-
-/* Container Responsive */
 .container-lg {
   max-width: 1200px;
   margin-left: auto;
@@ -36,19 +29,16 @@ a:hover {
   padding-right: 1rem;
 }
 
-/* Shadow Effects */
 .shadow-sm {
   box-shadow:
     0 1px 3px 0 rgba(0, 0, 0, 0.1),
     0 1px 2px 0 rgba(0, 0, 0, 0.06);
 }
 
-/* Hover Effects for Cards */
 .card-body {
   transition: transform 0.3s ease;
 }
 
-/* Gap Utilities */
 .gap-3 {
   gap: 1rem;
 }
@@ -57,12 +47,10 @@ a:hover {
   gap: 1.5rem;
 }
 
-/* Text Utilities */
 .opacity-90 {
   opacity: 0.9;
 }
 
-/* Responsive Typography */
 @media (max-width: 768px) {
   .display-4 {
     font-size: 2rem;
@@ -78,7 +66,6 @@ a:hover {
   }
 }
 
-/* Loading Animation */
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -94,7 +81,6 @@ a:hover {
   animation: fadeInUp 0.6s ease-out;
 }
 
-/* Smooth Scroll Behavior */
 html {
   scroll-behavior: smooth;
 }

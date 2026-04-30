@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="bg-dark text-white py-5" style={{ color: "white" }}>
       <div className="container-lg">
         <div className="row mb-5">
-          {/* About */}
+
           <div className="col-md-6 col-lg-3 mb-4 mb-lg-0">
             <h5 className="fw-bold mb-3">TechVault</h5>
             <p className="small" style={{ color: "white" }}>
@@ -14,7 +14,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Quick Links */}
           <div className="col-md-6 col-lg-3 mb-4 mb-lg-0">
             <h6 className="fw-bold mb-3">Navegação</h6>
             <ul className="list-unstyled">
@@ -57,7 +56,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact */}
           <div className="col-md-6 col-lg-3 mb-4 mb-lg-0">
             <h6 className="fw-bold mb-3">Contato</h6>
             <div
@@ -83,7 +81,6 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Social */}
           <div className="col-md-6 col-lg-3">
             <h6 className="fw-bold mb-3">Redes Sociais</h6>
             <div className="d-flex gap-2">
@@ -132,7 +129,6 @@ export default function Footer() {
 
         <hr className="bg-secondary" />
 
-        {/* Bottom */}
         <div className="row align-items-center" style={{ color: "white" }}>
           <div className="col-md-6" style={{ color: "white" }}>
             <p className="small mb-0" style={{ color: "white" }}>

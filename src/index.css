@@ -25,14 +25,7 @@ body {
   background-color: #fff;
   line-height: 1.6;
 }
-
-/* Typography */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+h1,h2,h3,h4,h5,h6 {
   font-weight: 700;
   letter-spacing: -0.02em;
   margin-bottom: 1rem;
@@ -49,8 +42,6 @@ h2 {
 h3 {
   font-size: clamp(1.25rem, 3vw, 1.75rem);
 }
-
-/* Buttons */
 .btn-primary {
   background-color: var(--primary-color);
   border-color: var(--primary-color);
@@ -98,7 +89,6 @@ h3 {
   color: white;
 }
 
-/* Section Padding */
 .section-padding {
   padding: 5rem 0;
 }
@@ -111,7 +101,6 @@ h3 {
   color: var(--text-light) !important;
 }
 
-/* Cards */
 .card {
   border: 1px solid var(--border-color);
   border-radius: 0.75rem;
@@ -127,7 +116,6 @@ h3 {
   padding: 2rem;
 }
 
-/* Icons */
 .icon-box {
   width: 3rem;
   height: 3rem;
@@ -153,7 +141,6 @@ h3 {
   color: var(--accent-color);
 }
 
-/* Hero Section */
 .hero-section {
   background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
   color: white;
@@ -179,7 +166,6 @@ h3 {
   z-index: 1;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .section-padding {
     padding: 3rem 0;

@@ -1,14 +1,11 @@
-
 import { Check } from "lucide-react";
 import { feedbacks } from "./feedbacks";
 import { benefits } from "./beneficios";
 
 export default function FeaturesSection() {
-
   return (
     <section id="features" className="section-padding bg-light-custom">
       <div className="container-lg">
-        {/* Stats Section */}
         <div className="row mb-5 text-center">
           <div className="col-12 mb-5">
             <h2 className="fw-bold">Por que escolher TechVault?</h2>
@@ -31,7 +28,6 @@ export default function FeaturesSection() {
           ))}
         </div>
 
-        {/* Benefits Section */}
         <div className="row align-items-center mt-5 pt-5">
           <div className="col-lg-6 mb-4 mb-lg-0">
             <h3 className="fw-bold mb-4">Diferenciais da Plataforma</h3>
