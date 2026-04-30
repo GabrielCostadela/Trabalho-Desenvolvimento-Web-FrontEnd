@@ -17,7 +17,7 @@ O projeto foi desenvolvido com foco em componentização, reutilização de comp
 
 * React
 * Vite
-* Bootstrap *(ou troque por shadcn/ui se vocês usaram)*
+* Bootstrap
 * CSS3
 * JavaScript
 * Lucide React
