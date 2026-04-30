@@ -1,16 +1,56 @@
-# React + Vite
+# TechVault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Nome da dupla
 
-Currently, two official plugins are available:
+* Gabriel Costadela Rezende
+* Gilvan Guimarães de Castro
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Descrição do projeto
 
-## React Compiler
+TechVault é uma startup fictícia de soluções tecnológicas inovadoras, desenvolvida como projeto acadêmico utilizando React com Vite.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A proposta da aplicação é apresentar uma interface moderna e responsiva para divulgação de serviços digitais voltados para empresas, oferecendo soluções em cloud computing, segurança digital, analytics e automação inteligente.
 
-## Expanding the ESLint configuration
+O projeto foi desenvolvido com foco em componentização, reutilização de componentes, organização visual, responsividade e aplicação de conceitos de Design System, criando uma experiência intuitiva e profissional.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologias utilizadas
+
+* React
+* Vite
+* Bootstrap *(ou troque por shadcn/ui se vocês usaram)*
+* CSS3
+* JavaScript
+* Lucide React
+
+## Instruções básicas de execução
+
+Clone o repositório:
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd techvault-react
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Execute o projeto em ambiente de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+Abra no navegador o endereço informado no terminal (geralmente `http://localhost:5173`).
+
+## Projeto acadêmico
+
+Desenvolvido para a disciplina de Desenvolvimento Web Front-end.
+Professor: Christien Lana Rachid.
