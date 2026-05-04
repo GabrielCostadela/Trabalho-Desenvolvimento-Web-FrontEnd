@@ -5,4 +5,4 @@ const feedbacks = [
     { number: "24/7", label: "Suporte Técnico" },
   ];
 
-  export { feedbacks };
+export { feedbacks };
