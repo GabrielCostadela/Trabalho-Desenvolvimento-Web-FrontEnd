@@ -2,7 +2,7 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-dark text-white py-5" style={{ color: "white" }}>
+    <footer id="contact" className="bg-dark text-white py-5" style={{ color: "white" }}>
       <div className="container-lg">
         <div className="row mb-5">
 
